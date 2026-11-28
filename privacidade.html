@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade · WatchPost</title>
+<meta name="description" content="Política de Privacidade do WatchPost: quais dados o app usa, onde ficam e como funciona o acesso ao Google Drive.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./">WatchPost</a>
+  <nav><a href="./">Início</a><a href="privacidade.html" aria-current="page">Privacidade</a><a href="termos.html">Termos</a></nav>
+</div></header>
+<main class="wrap">
+  <h1>Política de Privacidade</h1>
+  <p class="muted">Última atualização: 28 de novembro de 2026</p>
+
+  <p>Esta política explica como o aplicativo <b>WatchPost</b> (“app”) trata os seus dados. Em resumo: o app roda nos seus próprios aparelhos, não tem servidor próprio e não envia seus vídeos, senhas ou dados de uso para o desenvolvedor.</p>
+
+  <h2>1. Onde seus dados ficam</h2>
+  <p>As configurações (câmeras, casas, cenas, automações), as senhas das câmeras e das contas que você conecta, e as gravações ficam <b>somente nos aparelhos onde o WatchPost está instalado</b>. Senhas e autorizações são guardadas criptografadas, com uma chave própria de cada instalação. O desenvolvedor não tem acesso a nada disso.</p>
+
+  <h2>2. O que o app não faz</h2>
+  <ul>
+    <li>Não coleta dados de uso, estatísticas, anúncios ou rastreamento.</li>
+    <li>Não envia vídeos, imagens, senhas ou dados pessoais para servidores do desenvolvedor (não existe servidor do desenvolvedor).</li>
+    <li>Não vende nem compartilha dados com terceiros.</li>
+  </ul>
+
+  <h2>3. Google Drive (dados de usuário do Google)</h2>
+  <p>Se você ativar o envio para o Google Drive e tocar em <b>Entrar com Google</b>, o app solicita uma única permissão:</p>
+  <ul>
+    <li><b>Ver, editar, criar e excluir apenas os arquivos do Google Drive que você usa com este app</b> (escopo <code>https://www.googleapis.com/auth/drive.file</code>).</li>
+  </ul>
+  <p>Com essa permissão o app:</p>
+  <ul>
+    <li>cria a pasta <b>WatchPost</b> no seu Drive, com subpastas por câmera e por dia, e envia para lá os trechos de vídeo gravados pelas suas câmeras;</li>
+    <li>lista e apaga <b>somente esses arquivos criados por ele</b>, para cumprir os limites de dias e de espaço que você configurar;</li>
+    <li>lê o endereço de e-mail da conta conectada e o espaço usado/total do Drive, apenas para mostrar na tela do app.</li>
+  </ul>
+  <p>O app <b>não vê, não lê e não altera nenhum outro arquivo</b> do seu Drive. A autorização (token) fica guardada criptografada no aparelho onde você entrou e é usada somente por esse aparelho para enviar as suas gravações à sua própria conta. Nenhum dado do Google é enviado ao desenvolvedor ou a qualquer outra pessoa.</p>
+  <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Os dados do Google não são usados para publicidade, não são vendidos e não são usados para treinar modelos de inteligência artificial.</p>
+  <p><b>Como revogar:</b> no app, toque em <b>Desconectar</b> na seção Google Drive (o app também revoga a autorização no Google), ou remova o acesso do WatchPost em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Os vídeos já enviados continuam no seu Drive até você apagá-los.</p>
+
+  <h2>4. Serviços de terceiros que você escolhe usar</h2>
+  <p>Algumas funções só funcionam conectando o app a serviços de terceiros, sempre por iniciativa sua e com as suas próprias contas. Nesses casos, os dados vão diretamente do seu aparelho para o serviço, sujeitos à política de privacidade dele:</p>
+  <ul>
+    <li><b>Nuvem das câmeras</b> (plataforma Imou/Dahua e Conta Intelbras): para listar e assistir câmeras pela internet;</li>
+    <li><b>FAAC Simply Connect</b>: para abrir o portão, se você configurar;</li>
+    <li><b>Google Drive</b>: conforme a seção 3;</li>
+    <li><b>Provedor de IA</b> escolhido por você (opcional): se você ativar os resumos de eventos com IA, as imagens e descrições dos eventos são enviadas ao provedor que você configurar, com a sua chave;</li>
+    <li><b>Testes de rede</b> (opcional, na tela de diagnóstico): consultam serviços públicos de IP e velocidade.</li>
+  </ul>
+
+  <h2>5. Acesso por outros aparelhos</h2>
+  <p>Se você ativar o acesso pela rede local, outros aparelhos da sua casa (TV, outro computador) podem ver as câmeras, sempre com o código ou a senha que você definir.</p>
+
+  <h2>6. Exclusão dos dados</h2>
+  <p>Para apagar tudo, desinstale o app (no computador, apague também a pasta de dados do WatchPost) e apague a pasta <b>WatchPost</b> do seu Google Drive, se tiver usado o envio. Como o desenvolvedor não guarda dados seus, não há nada a ser excluído do lado dele.</p>
+
+  <h2>7. Crianças</h2>
+  <p>O app não é direcionado a menores de 13 anos e não coleta dados de crianças.</p>
+
+  <h2>8. Alterações</h2>
+  <p>Esta política pode ser atualizada. A data no topo indica a versão em vigor.</p>
+
+  <h2>9. Contato</h2>
+  <p>Dúvidas sobre privacidade: <a href="mailto:jsgurgel@gmail.com">jsgurgel@gmail.com</a></p>
+</main>
+<footer><div class="wrap">
+  <p class="muted">© 2026 WatchPost · <a href="./">Início</a> · <a href="termos.html">Termos de Uso</a></p>
+</div></footer>
+</body>
+</html>
